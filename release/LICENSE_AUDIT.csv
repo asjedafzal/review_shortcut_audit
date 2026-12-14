@@ -1,0 +1,8 @@
+component,spdx,url,redistribute_text,commercial_use,share_alike,note,verified
+Amazon Reviews 2023,NOASSERTION,https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023/discussions/1,False,False,False,Maintainers state they cannot assign a licence; release hashes only.,False
+OpSpam deceptive reviews,CC-BY-NC-SA-3.0,https://arxiv.org/pdf/2306.02827,True,False,True,Reported; another repository lists CC0. Check the licence shipped with your copy.,False
+TripAdvisor truthful (OpSpam),CC-BY-NC-SA-3.0,https://arxiv.org/pdf/2306.02827,False,False,True,Third-party review text; release hashes only.,False
+Qwen generator,Apache-2.0,https://huggingface.co/Qwen,True,True,False,Confirm exact checkpoint; some sizes differ.,False
+SmolLM generator,Apache-2.0,https://huggingface.co/HuggingFaceTB,True,True,False,Confirm exact checkpoint.,False
+StableLM generator,LicenseRef-StabilityAI-NC-Research,https://huggingface.co/stabilityai/stablelm-2-zephyr-1_6b,False,False,False,Zephyr 1.6B card lists a non-commercial research licence. Check output terms.,False
+TinyLlama generator,Apache-2.0,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0,True,True,False,Confirm exact checkpoint.,False

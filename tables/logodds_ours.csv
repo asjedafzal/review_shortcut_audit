@@ -1,0 +1,31 @@
+ngram,log_odds_z,pmi_positive,favours
+experience,19.59,0.704,positive
+software,19.29,0.61,positive
+review,18.54,0.685,positive
+user,16.71,0.697,positive
+chicago,16.34,0.49,positive
+its,16.13,0.523,positive
+features,14.4,0.672,positive
+making,14.11,0.66,positive
+product,13.83,0.444,positive
+interface,13.58,0.762,positive
+recently,12.84,0.673,positive
+highly,12.77,0.56,positive
+friendly,12.19,0.528,positive
+this software,12.03,0.687,positive
+customer,11.85,0.597,positive
+you,-31.13,-0.938,genuine
+so,-22.75,-1.095,genuine
+get,-19.29,-1.135,genuine
+it,-19.11,-0.275,genuine
+really,-18.9,-1.308,genuine
+like,-18.05,-0.846,genuine
+if,-17.27,-0.98,genuine
+love,-16.66,-1.327,genuine
+good,-16.37,-1.19,genuine
+very,-16.3,-0.702,genuine
+have,-15.76,-0.443,genuine
+on,-15.73,-0.422,genuine
+just,-15.72,-0.881,genuine
+but,-14.84,-0.407,genuine
+you can,-14.67,-1.732,genuine

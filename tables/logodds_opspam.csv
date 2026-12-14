@@ -1,0 +1,31 @@
+ngram,log_odds_z,pmi_positive,favours
+my,11.36,0.387,positive
+chicago,10.41,0.438,positive
+my room,5.96,0.593,positive
+luxury,5.83,0.859,positive
+experience,4.96,0.43,positive
+my wife,4.89,0.581,positive
+my stay,4.88,0.645,positive
+wife,4.69,0.554,positive
+east hotel,4.41,0.834,positive
+at the,4.39,0.233,positive
+with my,4.27,0.599,positive
+husband and,4.22,0.615,positive
+amazing,4.22,0.567,positive
+hyatt regency,4.21,0.763,positive
+be,4.2,0.223,positive
+location,-7.98,-1.002,genuine
+floor,-6.85,-1.365,genuine
+is,-6.22,-0.277,genuine
+bathroom,-5.69,-0.793,genuine
+large,-5.46,-1.347,genuine
+michigan,-5.34,-1.399,genuine
+small,-5.31,-1.043,genuine
+great,-5.3,-0.381,genuine
+reviews,-5.21,-2.088,genuine
+no,-4.94,-0.429,genuine
+street,-4.93,-1.837,genuine
+night,-4.85,-0.431,genuine
+helpful,-4.55,-0.73,genuine
+rate,-4.49,-1.163,genuine
+quiet,-4.45,-1.755,genuine

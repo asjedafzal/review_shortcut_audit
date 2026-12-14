@@ -1,0 +1,42 @@
+\begin{table}[t]
+\centering\small
+\caption{Shortcut Reliance Score by benchmark and intervention}\label{tab:shortcut_audit}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lllllll}
+\toprule
+benchmark & detector & measure & raw\_AUROC & ablated\_AUROC & SRS & n \\
+\midrule
+ours & probe & probe\_first12 & 0.941 & -- & -- & 10784 \\
+ours & probe & probe\_char\_ngram & 0.978 & -- & -- & 10784 \\
+ours & probe & probe\_surface & 0.869 & -- & -- & 10784 \\
+ours & tfidf\_lr & length\_matched & 0.974 & 0.972 & 0.002 & 2682 \\
+ours & tfidf\_lr & style\_neutral & 0.974 & 0.974 & -0.000 & 10784 \\
+ours & tfidf\_lr & function\_words\_only & 0.974 & 0.853 & 0.121 & 10784 \\
+ours & tfidf\_lr & hotel\_masked & 0.944 & 0.925 & 0.019 & 720 \\
+ours & roberta & length\_matched & 0.991 & 0.989 & 0.002 & 2682 \\
+ours & roberta & style\_neutral & 0.991 & 0.974 & 0.017 & 10784 \\
+ours & roberta & function\_words\_only & 0.991 & 0.782 & 0.209 & 10784 \\
+ours & roberta & hotel\_masked & 0.969 & 0.954 & 0.016 & 720 \\
+opspam & probe & probe\_first12 & 0.843 & -- & -- & 478 \\
+opspam & probe & probe\_char\_ngram & 0.960 & -- & -- & 478 \\
+opspam & probe & probe\_surface & 0.750 & -- & -- & 478 \\
+opspam & tfidf\_lr & length\_matched & 0.965 & 0.967 & -0.002 & 416 \\
+opspam & tfidf\_lr & style\_neutral & 0.965 & 0.964 & 0.001 & 478 \\
+opspam & tfidf\_lr & function\_words\_only & 0.965 & 0.783 & 0.182 & 478 \\
+opspam & tfidf\_lr & hotel\_masked & 0.965 & 0.951 & 0.014 & 478 \\
+opspam & roberta & length\_matched & 0.930 & 0.934 & -0.004 & 416 \\
+opspam & roberta & style\_neutral & 0.930 & 0.927 & 0.003 & 478 \\
+opspam & roberta & function\_words\_only & 0.930 & 0.780 & 0.151 & 478 \\
+opspam & roberta & hotel\_masked & 0.930 & 0.916 & 0.014 & 478 \\
+hc3 & probe & probe\_first12 & 0.928 & -- & -- & 1785 \\
+hc3 & probe & probe\_char\_ngram & 0.997 & -- & -- & 1785 \\
+hc3 & probe & probe\_surface & 0.933 & -- & -- & 1785 \\
+hc3 & tfidf\_lr & length\_matched & 0.993 & 0.989 & 0.004 & 822 \\
+hc3 & tfidf\_lr & style\_neutral & 0.993 & 0.993 & 0.000 & 1785 \\
+hc3 & tfidf\_lr & function\_words\_only & 0.993 & 0.958 & 0.035 & 1785 \\
+hc3 & roberta & length\_matched & 1.000 & 1.000 & -0.000 & 822 \\
+hc3 & roberta & style\_neutral & 1.000 & 0.995 & 0.005 & 1785 \\
+hc3 & roberta & function\_words\_only & 1.000 & 0.963 & 0.037 & 1785 \\
+\bottomrule
+\end{tabular}}
+\end{table}

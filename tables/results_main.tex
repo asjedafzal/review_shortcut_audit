@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Main benchmark, paired test rows}\label{tab:results_main}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllllllll}
+\toprule
+set & detector & n\_pos & n\_neg & AUROC & AUROC\_lo & AUROC\_hi & AUPRC & MacroF1 & FPR@95TPR & TPR@1\%FPR & DetectionRate \\
+\midrule
+full\_test\_paired & tfidf\_lr & 1665 & 1425 & 0.973 & 0.966 & 0.979 & 0.980 & 0.910 & 0.159 & 0.778 & 0.939 \\
+full\_test\_paired & roberta & 1665 & 1425 & 0.989 & 0.986 & 0.992 & 0.992 & 0.951 & 0.047 & 0.858 & 0.947 \\
+full\_test\_paired & binoculars & 1665 & 1425 & 0.729 & 0.706 & 0.754 & 0.787 & 0.661 & 0.886 & 0.175 & 0.527 \\
+full\_test\_paired & fastdetect & 1665 & 1425 & 0.731 & 0.705 & 0.758 & 0.789 & 0.667 & 0.857 & 0.195 & 0.584 \\
+\bottomrule
+\end{tabular}}
+\end{table}

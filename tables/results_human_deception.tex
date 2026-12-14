@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small
+\caption{Human-written deception against genuine reviews, no machine text}\label{tab:results_human_deception}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llllllllllll}
+\toprule
+set & detector & n\_pos & n\_neg & AUROC & AUROC\_lo & AUROC\_hi & AUPRC & MacroF1 & FPR@95TPR & TPR@1\%FPR & DetectionRate \\
+\midrule
+primary\_hotels & tfidf\_lr & 201 & 240 & 0.874 & 0.829 & 0.916 & 0.860 & 0.762 & 0.496 & 0.274 & 0.841 \\
+primary\_hotels & roberta & 201 & 240 & 0.928 & 0.907 & 0.949 & 0.913 & 0.849 & 0.315 & 0.317 & 0.799 \\
+primary\_hotels & binoculars & 201 & 240 & 0.574 & 0.550 & 0.599 & 0.574 & 0.533 & 0.975 & 0.075 & 0.259 \\
+primary\_hotels & fastdetect & 201 & 240 & 0.572 & 0.545 & 0.598 & 0.557 & 0.543 & 0.950 & 0.035 & 0.363 \\
+\bottomrule
+\end{tabular}}
+\end{table}

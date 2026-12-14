@@ -1,0 +1,31 @@
+ngram,log_odds_z,pmi_positive,favours
+can,18.55,0.276,positive
+important,18.23,0.584,positive
+may,18.03,0.443,positive
+it is,16.92,0.399,positive
+or,15.81,0.231,positive
+such as,15.36,0.504,positive
+help,15.18,0.537,positive
+important to,14.47,0.664,positive
+can be,12.74,0.395,positive
+and,12.53,0.109,positive
+such,11.88,0.364,positive
+to,11.74,0.092,positive
+financial,11.04,0.52,positive
+helps,10.97,0.576,positive
+it can,10.61,0.467,positive
+you,-23.33,-0.341,genuine
+but,-22.22,-0.808,genuine
+so,-17.71,-0.627,genuine
+do,-17.58,-0.729,genuine
+would,-16.37,-0.717,genuine
+just,-16.16,-0.895,genuine
+what,-15.0,-0.8,genuine
+was,-14.68,-0.574,genuine
+my,-14.39,-2.665,genuine
+now,-14.31,-1.822,genuine
+no,-14.22,-0.927,genuine
+all,-13.9,-0.573,genuine
+re,-13.8,-1.061,genuine
+get,-13.65,-0.703,genuine
+we,-13.63,-0.627,genuine
